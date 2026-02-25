@@ -47,9 +47,9 @@ public :
 
 void showMenu() {
 
-    cout << "\n************************************\n";
+    cout << "\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n";
     cout << "     STUDENT MANAGEMENT SYSTEM      \n";
-    cout << "************************************\n";
+    cout << "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n";
     cout << " 1. Add Student\n";
     cout << " 2. Update Student\n";
     cout << " 3. View All Students\n";
